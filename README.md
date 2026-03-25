@@ -105,3 +105,7 @@ sudo rm -rf etcd_data/member
 
 rm -rf apisix_log/*.log
 ```
+
+api dashboard - http://localhost:9180/ui/
+grafana - http://localhost:3000
+prometheus - http://localhost:9090
